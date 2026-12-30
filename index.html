@@ -326,8 +326,10 @@ nav .links a:hover{color:var(--ink);background:var(--card)}
       <ul><li>Maintained server and cloud configurations, applying updates and patches to keep systems secure and up to date.</li>
       <li>Managed data backup systems to prevent data loss and ensure reliable recovery.</li>
       <li>Diagnosed Wi-Fi and wired network issues and optimized network performance.</li>
-      <li>Resolved hardware and software issues on Windows, macOS, Linux and mobile, onsite and remote, in Japanese, English and Indonesian.</li>
-      <li>Kept IT asset inventory and multilingual technical records; cut redundant licences with Finance; reported to Japan HQ.</li></ul>
+      <li>Provided L1 and L2 support for hardware, software and network issues on Windows, macOS, Linux and mobile, onsite and remote, in Japanese, English and Indonesian.</li>
+      <li>Managed and prioritized support tickets in JIRA and monitored SLA compliance.</li>
+      <li>Conducted user access reviews and assisted with Identity and Access Management (IAM).</li>
+      <li>Kept IT asset inventory, documentation and knowledge bases; translated technical documentation between Japanese and Indonesian; cut redundant licences with Finance; reported to Japan HQ.</li></ul>
       <a class="award" href="https://drive.google.com/file/d/1f6TB_06Ar8ICUrSU9xJ5yX9hBcV6TMHB/view?usp=sharing">Certificate of commendation from HQ, 2022</a>
     </div></div>
     <div class="job"><time>2010 – 2014</time><div>
@@ -397,17 +399,17 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const w=[['Skills',40],['Sector',20],['Experience',15],['Work pattern',10],['Education',10],['Location',5]];
 document.getElementById('bars').innerHTML=w.map(([n,v])=>`<div class="bar"><span>${n}</span><i style="width:${v/40*100}%"></i><em>${v}</em></div>`).join('');
 const sk=[['Networking',['TCP/IP','Routing & switching','VLAN','OSPF','ACL','NAT','VPN concepts','Wi-Fi / LAN troubleshooting']],
-['Security foundations',['Authentication & sessions','Row Level Security','Least privilege','Secrets management','Patch management','Backup & recovery']],
+['Security foundations',['IAM & user access reviews','Authentication & sessions','Row Level Security','Least privilege','Secrets management','Patch management','Backup & recovery']],
 ['Systems & cloud',['Windows','macOS','Linux','Microsoft 365 admin','VMware','AWS','BOX']],
 ['Development & automation',['JavaScript','Next.js','SQL / PostgreSQL','REST APIs','Git & GitHub','Python basics']],
-['IT service',['Remote desktop support','JIRA ticketing','IT asset management','Technical writing EN / JP / ID']]];
+['IT service',['L1/L2 support','SLA monitoring','Remote desktop support','JIRA ticketing','IT asset management','Technical writing EN / JP / ID']]];
 document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
 const cl=[['CCNA: Enterprise Networking, Security & Automation','Cisco Networking Academy (Digitalent KOMINFO)','Jun 2024','https://www.credly.com/badges/daf436c5-bff3-433f-9f17-9d5d5fe85911'],
 ['DevNet Associate','Cisco Networking Academy (Digitalent KOMINFO)','Mar 2024','https://www.credly.com/badges/27b8d423-e55a-4cb6-aa09-94a42758906e'],
 ['Full Stack Web Development Program','Capstone: Laras Karya','2026',''],
 ['AWS Academy Cloud Foundations','Amazon Web Services','Sep 2023','https://www.credly.com/badges/8846bca1-ed60-4ebf-bcc0-e0e0ae1dabda/public_url'],
 ['Google Project Management Professional Certificate','Google (Coursera)','Aug 2023','https://coursera.org/share/70d86bfacdfbfe8b4a745c8c2ca62879'],
-['Full Stack Digital Marketing Program','RevoU','Sep 2023','https://drive.google.com/file/d/14rFuRXxy3px-1w2ELub_cIGZJhbGacpP/view?usp=sharing'],
+['Digital Marketing Apprenticeship','RevoU','May 2023 – Jan 2024','https://drive.google.com/file/d/14rFuRXxy3px-1w2ELub_cIGZJhbGacpP/view?usp=sharing'],
 ['Data Engineering Certification','DQLab (Digitalent KOMINFO)','Dec 2022','https://drive.google.com/file/d/16TQRr_JSJcVyID-vBfM35WiNCf-0Zcjd/view?usp=sharing'],
 ['Japanese Language Proficiency Test N3','Japan Foundation','Jan 2017','https://drive.google.com/file/d/1Agf0NZI7vFkDcL7y2OB4AN9bLHEhszZy/view?usp=sharing']];
 document.getElementById('cl').innerHTML=cl.map(([t,o,d,u])=>{const inner=`<b>${esc(t)}</b><time>${esc(d)}</time><span>${esc(o)}</span>`;return u?`<a class="cert" href="${esc(u)}">${inner}</a>`:`<div class="cert">${inner}</div>`}).join('');
