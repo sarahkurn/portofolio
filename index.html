@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarah Kurniasih portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for an IT support specialist moving into cybersecurity. Visitors read a featured web project case study with database access policies, an experience timeline, grouped skills and certifications with links. Black and white with a mint colour field and an illustrated network diagram. Also known as a CV site, personal homepage or resume website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0c0c);--ink:light-dark(#0b0c0c,#f4f6f5);--mute:light-dark(#4d5452,#a9b3b0);--mint:#b8f5d0;--field:light-dark(#b8f5d0,#141716);--fink:light-dark(#0b0c0c,#b8f5d0);--line:light-dark(#d9dedc,#2a2f2d);--card:light-dark(#f4f6f5,#151817)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+h3{font-size:20px}
+a{color:inherit}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:17px;margin-bottom:28px}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}
+:focus-visible{outline:3px solid var(--fink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;margin-right:auto}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;color:var(--mute);padding:10px 10px;border-radius:8px;font-size:15px}
+nav .links a:hover{color:var(--ink);background:var(--card)}
+@media(max-width:640px){nav b{flex-basis:100%}}
+</style>
+<nav><div class="wrap"><b>Sarah Kurniasih</b><div class="links"><a href="#project">Project</a><a href="#path">Path</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(640px,86vh)}
+.hero .txt{padding:clamp(36px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(38px,5.4vw,60px);margin-bottom:18px}
+.hero .role{font-weight:600;margin-bottom:10px}
+.hero .pic{background:var(--field);display:flex;align-items:center;justify-content:center;padding:24px}
+.hero svg{width:100%;max-width:620px;height:auto}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px}
+.facts div{font-size:14px;color:var(--mute)}
+.facts strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:30px;color:var(--ink);line-height:1.1}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero .pic{order:-1;padding:16px}}
+</style>
+<header class="hero">
+  <div class="txt">
+    <div class="role">IT Support &amp; Network Specialist, moving into security operations</div>
+    <h1>I keep systems running. Now I’m learning to keep them safe.</h1>
+    <p class="lead">Seven years of supporting users and infrastructure at a Japanese multinational, a CCNA foundation in enterprise networking and security, and a 2026 full-stack project where I built the login flow and database access rules. I’m looking for an entry-level SOC Analyst or IT Security role, especially with Japan-facing teams.</p>
+    <div class="btns">
+      <a class="btn solid" href="#project">See my project</a>
+      <a class="btn" href="https://www.linkedin.com/in/sarah-kurniasih">LinkedIn</a>
+      <a class="btn" href="https://github.com/sarahkurn">GitHub</a>
+    </div>
+    <div class="facts">
+      <div><strong>7+ yrs</strong>IT support</div>
+      <div><strong>CCNA</strong>ENSA, 2024</div>
+      <div><strong>29</strong>RLS policies in one project</div>
+      <div><strong>3</strong>languages: ID · EN · JP</div>
+    </div>
+  </div>
+  <div class="pic" aria-label="Illustration: user devices connect through a switch and firewall to a server and cloud, watched by a security log console">
+    <svg viewBox="0 0 620 520" role="img">
+      <defs>
+        <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b302e"/><stop offset="1" stop-color="#0b0c0c"/></linearGradient>
+        <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3ebe7"/></linearGradient>
+        <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9ee9bd"/><stop offset="1" stop-color="#6fd39b"/></linearGradient>
+      </defs>
+      <!-- far grid -->
+      <g stroke="#0b0c0c" stroke-opacity=".08">
+        <path d="M0 100H620M0 200H620M0 300H620M0 400H620M100 0V520M200 0V520M300 0V520M400 0V520M500 0V520"/>
+      </g>
+      <!-- links -->
+      <g fill="none" stroke="#0b0c0c" stroke-width="3" stroke-linecap="round">
+        <path d="M120 150 C170 150 180 250 228 250"/>
+        <path d="M110 270 C160 270 180 262 228 262"/>
+        <path d="M120 390 C170 390 180 274 228 274"/>
+        <path d="M330 262 H374"/>
+        <path d="M454 240 C490 200 500 150 520 140"/>
+        <path d="M454 286 C490 320 500 360 518 372"/>
+      </g>
+      <g fill="#0b0c0c"><circle class="pk" r="5"><animateMotion dur="3s" repeatCount="indefinite" path="M120 150 C170 150 180 250 228 250 H330 H374"/></circle><circle class="pk" r="5"><animateMotion dur="3.6s" begin="1s" repeatCount="indefinite" path="M120 390 C170 390 180 274 228 274 H330 H374"/></circle></g>
+      <!-- laptop -->
+      <g transform="translate(36 108)">
+        <ellipse cx="46" cy="76" rx="52" ry="7" fill="#0b0c0c" opacity=".15"/>
+        <rect x="8" y="0" width="76" height="52" rx="6" fill="url(#g1)"/>
+        <rect x="14" y="6" width="64" height="40" rx="3" fill="#b8f5d0"/>
+        <path d="M22 18h30M22 26h44M22 34h22" stroke="#0b0c0c" stroke-width="3" stroke-linecap="round"/>
+        <path d="M0 56h92l-6 10H6z" fill="#3a403d"/>
+      </g>
+      <!-- desktop -->
+      <g transform="translate(30 228)">
+        <ellipse cx="44" cy="84" rx="40" ry="6" fill="#0b0c0c" opacity=".15"/>
+        <rect x="0" y="0" width="84" height="58" rx="6" fill="url(#g1)"/>
+        <rect x="6" y="6" width="72" height="44" rx="3" fill="url(#g2)"/>
+        <circle cx="42" cy="28" r="10" fill="none" stroke="#0b0c0c" stroke-width="3"/><path d="M42 22v7l5 3" stroke="#0b0c0c" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M36 58h12l4 20H32z" fill="#3a403d"/>
+      </g>
+      <!-- phone -->
+      <g transform="translate(66 352)">
+        <ellipse cx="22" cy="80" rx="26" ry="5" fill="#0b0c0c" opacity=".15"/>
+        <rect x="0" y="0" width="44" height="76" rx="9" fill="url(#g1)"/>
+        <rect x="5" y="9" width="34" height="56" rx="3" fill="#b8f5d0"/>
+        <rect x="12" y="24" width="20" height="16" rx="3" fill="none" stroke="#0b0c0c" stroke-width="3"/><path d="M15 24v-5a7 7 0 0 1 14 0v5" fill="none" stroke="#0b0c0c" stroke-width="3"/>
+      </g>
+      <!-- switch -->
+      <g transform="translate(222 236)">
+        <rect x="0" y="6" width="112" height="46" rx="6" fill="#0b0c0c" opacity=".18"/>
+        <rect x="0" y="0" width="108" height="44" rx="6" fill="url(#g1)"/>
+        <g fill="#b8f5d0"><rect x="10" y="14" width="12" height="9" rx="2"/><rect x="26" y="14" width="12" height="9" rx="2"/><rect x="42" y="14" width="12" height="9" rx="2"/><rect x="58" y="14" width="12" height="9" rx="2"/></g>
+        <circle cx="88" cy="18" r="4" fill="#6fd39b"/>
+        <text x="10" y="37" font-family="Inter,sans-serif" font-size="9" fill="#a9b3b0">switch · VLAN 10</text>
+      </g>
+      <!-- firewall shield -->
+      <g transform="translate(372 206)">
+        <ellipse cx="42" cy="112" rx="40" ry="6" fill="#0b0c0c" opacity=".15"/>
+        <path d="M42 0 L84 14 V52 C84 80 64 98 42 108 C20 98 0 80 0 52 V14 Z" fill="url(#g1)"/>
+        <path d="M42 0 L84 14 V52 C84 80 64 98 42 108 Z" fill="#000" opacity=".25"/>
+        <path d="M24 54 l12 12 l24 -26" fill="none" stroke="#b8f5d0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="42" y="128" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#0b0c0c">firewall · ACL</text>
+      </g>
+      <!-- server -->
+      <g transform="translate(506 330)">
+        <ellipse cx="38" cy="104" rx="40" ry="6" fill="#0b0c0c" opacity=".15"/>
+        <rect x="0" y="0" width="76" height="98" rx="6" fill="url(#g1)"/>
+        <g fill="#2f3532"><rect x="7" y="8" width="62" height="22" rx="3"/><rect x="7" y="38" width="62" height="22" rx="3"/><rect x="7" y="68" width="62" height="22" rx="3"/></g>
+        <g fill="#6fd39b"><circle cx="58" cy="19" r="3"/><circle cx="58" cy="49" r="3"/><circle cx="58" cy="79" r="3"/></g>
+        <text x="38" y="122" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#0b0c0c">database · RLS</text>
+      </g>
+      <!-- cloud -->
+      <g transform="translate(486 92)">
+        <path d="M24 70 a24 24 0 0 1 4-47 a32 32 0 0 1 60-6 a24 24 0 0 1 22 53 z" fill="url(#g2)" stroke="#0b0c0c" stroke-width="3"/>
+        <text x="62" y="54" text-anchor="middle" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#0b0c0c">cloud</text>
+      </g>
+      <!-- log console -->
+      <g transform="translate(206 34)">
+        <rect x="6" y="8" width="262" height="150" rx="10" fill="#0b0c0c" opacity=".18"/>
+        <rect x="0" y="0" width="258" height="146" rx="10" fill="#0b0c0c"/>
+        <circle cx="16" cy="15" r="4" fill="#3a403d"/><circle cx="30" cy="15" r="4" fill="#3a403d"/><circle cx="44" cy="15" r="4" fill="#3a403d"/>
+        <g font-family="ui-monospace,Menlo,monospace" font-size="11">
+          <text x="14" y="46" fill="#6fd39b">✓ auth.login      user verified</text>
+          <text x="14" y="66" fill="#a9b3b0">· patch.apply     kb-2026-12</text>
+          <text x="14" y="86" fill="#ff9b9b">✕ rls.deny        not row owner</text>
+          <text x="14" y="106" fill="#a9b3b0">· backup.run      completed</text>
+          <text x="14" y="126" fill="#b8f5d0">› watching 4 sources…</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+#project{border-top:1px solid var(--line)}
+.ph{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.tag{display:inline-block;font-size:14px;font-weight:600;background:var(--mint);color:#0b0c0c;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.meta{border:1px solid var(--line);border-radius:14px;padding:20px}
+.meta dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;font-size:15px}
+.meta dt{color:var(--mute)}.meta dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.sec{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin:36px 0}
+.sec div{background:var(--card);border-radius:14px;padding:20px}
+.sec h3{margin-bottom:8px}
+.sec p{font-size:15px;color:var(--mute);margin:0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:12px}
+.flow{list-style:none;margin:16px 0 0;padding:0;counter-reset:f}
+.flow li{position:relative;padding:0 0 18px 44px;counter-increment:f}
+.flow li::before{content:counter(f);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--fink);color:var(--bg);font:700 14px/30px "Space Grotesk",sans-serif;text-align:center}
+.flow li::after{content:"";position:absolute;left:14px;top:30px;bottom:2px;width:2px;background:var(--line)}
+.flow li:last-child::after{display:none}
+.flow b{display:block}
+.flow span{color:var(--mute);font-size:15px}
+.code{background:#0b0c0c;color:#e7ecea;border-radius:14px;overflow:hidden;margin-top:16px}
+.code header{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 16px;border-bottom:1px solid #2a2f2d;font-size:13px;color:#a9b3b0}
+.code button{min-height:36px;padding:0 14px;border-radius:8px;border:1px solid #3a403d;background:transparent;color:#e7ecea;font:600 13px Inter,sans-serif;cursor:pointer}
+.code pre{margin:0;padding:16px;font:13px/1.6 ui-monospace,Menlo,Consolas,monospace}
+.code .c{color:#7f8a86}.code .k{color:#b8f5d0}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+.bars{margin-top:16px;display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:15px}
+.bar i{display:block;height:14px;border-radius:7px;background:var(--fink)}
+.bar em{font-style:normal;font-weight:600;text-align:right}
+.plinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+@media(max-width:820px){.ph,.split{grid-template-columns:1fr}}
+</style>
+<section class="band" id="project"><div class="wrap">
+  <div class="ph">
+    <div>
+      <span class="tag">Featured project · 2026</span>
+      <h2>Laras Karya: a career platform where every user sees only their own data</h2>
+      <p class="lead">A green-jobs platform that helps Indonesian women find suitable work, see which skills they still need and take a matching course. Built by a team of four as the capstone of a full-stack web development program. My part sat where the app meets its data: authentication, the database and its access rules, the matching logic and the documentation.</p>
+    </div>
+    <div class="meta">
+      <dl>
+        <dt>Role</dt><dd>Full-stack developer, database owner</dd>
+        <dt>Team</dt><dd>4 people</dd>
+        <dt>Stack</dt><dd><div class="chips"><span>Next.js</span><span>JavaScript</span><span>Supabase Auth</span><span>PostgreSQL</span><span>Gemini API</span><span>Vercel</span></div></dd>
+        <dt>Data</dt><dd>19 tables, 29 Row Level Security policies</dd>
+      </dl>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div><h3>Authentication</h3><p>Email sign-up with verification, login, session handling and an auth callback, built with Supabase Auth and Next.js server actions.</p></div>
+    <div><h3>Least-privilege data access</h3><p>Row Level Security on every table: users reach only their own rows, and admins see a profile only when that person has applied to a job.</p></div>
+    <div><h3>Secrets kept server-side</h3><p>The service-role key never reaches the browser. Secrets live in environment variables, kept out of client code and the repository.</p></div>
+    <div><h3>Abuse limits on AI</h3><p>AI features (Gemini) are documented with per-user daily quotas and cached answers, so one account can’t run up cost.</p></div>
+  </div>
+
+  <div class="split">
+    <div>
+      <h3>How a request is checked</h3>
+      <ol class="flow">
+        <li><b>Sign up</b><span>The user registers with email and password.</span></li>
+        <li><b>Verify email</b><span>Supabase sends a confirmation link; the account stays unconfirmed until it’s used.</span></li>
+        <li><b>Callback creates a session</b><span>The app exchanges the link’s one-time code for a session cookie.</span></li>
+        <li><b>Server action runs the query</b><span>Every read or write goes out with the user’s session, never with the service key.</span></li>
+        <li><b>Postgres checks the row</b><span>RLS compares <code>auth.uid()</code> with the row’s owner and refuses anything else.</span></li>
+      </ol>
+    </div>
+    <div>
+      <h3>Two of the policies</h3>
+      <div class="code">
+        <header><span>schema.sql · PostgreSQL</span><button type="button" id="copy">Copy</button></header>
+<pre id="sql"><span class="c">-- A user can only create an application for themself,
+-- and it must start as "in process" (no self-approval).</span>
+<span class="k">create policy</span> applications_insert_own
+  on public.applications for insert to authenticated
+  <span class="k">with check</span> (user_id = (select auth.uid())
+              and current_status = 'diproses');
+
+<span class="c">-- Admins read a profile only if that person applied.</span>
+<span class="k">create policy</span> profiles_select
+  on public.profiles for select to authenticated
+  <span class="k">using</span> (id = auth.uid()
+         or (is_admin() and exists (
+           select 1 from applications a
+           where a.user_id = profiles.id)));</pre>
+      </div>
+      <p class="note">Shortened from the project’s schema export; the logic is unchanged.</p>
+    </div>
+  </div>
+
+  <div class="split" style="margin-top:40px">
+    <div>
+      <h3>Job-match score: how the 100 points are weighted</h3>
+      <p class="note" style="margin:6px 0 0">The matching engine compares a user’s assessment with each job and explains the gap. Missing required skills point straight to courses.</p>
+      <div class="bars" id="bars"></div>
+    </div>
+    <div>
+      <h3>Also mine on this project</h3>
+      <ul style="margin:12px 0 0;padding-left:20px;color:var(--mute)">
+        <li>The four-step skills assessment and its profile integration</li>
+        <li>Database schema, migrations and ERD</li>
+        <li>Database, API and AI feature documentation</li>
+        <li>Usability test scripts and analysis of the results</li>
+      </ul>
+      <div class="plinks">
+        <a class="btn solid" href="https://github.com/hevxpr/laras-karya">GitHub repository</a>
+        <a class="btn" href="https://laras-karya-v2.vercel.app">Live app</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+#path{background:var(--field);color:var(--fink)}
+#path p.lead{color:inherit;opacity:.8}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:12px}
+.step{padding:22px 20px 4px 0;border-top:3px solid currentColor;position:relative}
+.step::before{content:"";position:absolute;top:-10px;left:0;width:16px;height:16px;border-radius:50%;background:currentColor}
+.step.next{border-top-style:dashed}
+.step.next::before{background:var(--field);border:3px solid currentColor}
+.step small{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.step h3{margin-bottom:8px}
+.step p{font-size:15px}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr;row-gap:20px}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="band" id="path"><div class="wrap">
+  <h2>From fixing problems to spotting them</h2>
+  <p class="lead">Each step built on the one before. Security operations is the next one.</p>
+  <div class="steps">
+    <div class="step"><small>2013 – 2023</small><h3>IT support</h3><p>Users, devices, backups, patches and asset records, in three languages, for a Japanese company’s Indonesia office.</p></div>
+    <div class="step"><small>2024</small><h3>Networking</h3><p>CCNA Enterprise Networking, Security &amp; Automation and Cisco DevNet Associate: routing, ACLs, VPN concepts and automation.</p></div>
+    <div class="step"><small>2026</small><h3>Building apps</h3><p>Full-stack program: seeing how authentication, sessions and database permissions work from the inside.</p></div>
+    <div class="step next"><small>Next</small><h3>Security operations</h3><p>Entry-level SOC Analyst or IT Security: monitoring, triage and hardening.</p></div>
+  </div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0;margin-top:20px}
+.job{display:grid;grid-template-columns:11em minmax(0,1fr);gap:20px;padding:22px 0;border-top:1px solid var(--line)}
+.job time{color:var(--mute);font-size:15px;font-weight:500}
+.job h3{margin-bottom:4px}
+.job .org{color:var(--mute);margin-bottom:10px;font-size:15px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin-bottom:4px}
+.award{display:inline-block;margin-top:10px;background:var(--mint);color:#0b0c0c;font-size:14px;font-weight:600;padding:4px 12px;border-radius:8px;text-decoration:none}
+@media(max-width:640px){.job{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl">
+    <div class="job"><time>Oct 2023 – present</time><div>
+      <h3>Career break: upskilling &amp; freelance IT support</h3><div class="org">Remote</div>
+      <ul><li>Earned CCNA (ENSA), Cisco DevNet Associate and AWS Cloud Foundations; completed a full-stack web development program in 2026.</li>
+      <li>Freelance support: first-level response, network troubleshooting, Microsoft 365 administration, OS support, system updates and patch management.</li></ul>
+    </div></div>
+    <div class="job"><time>Jan 2017 – Sep 2023</time><div>
+      <h3>HR &amp; IT Staff</h3><div class="org">Fuji Electric Co., Ltd. · Representative Office Indonesia</div>
+      <ul><li>Maintained server and cloud configurations, applying updates and patches to keep systems secure and up to date.</li>
+      <li>Managed data backup systems to prevent data loss and ensure reliable recovery.</li>
+      <li>Diagnosed Wi-Fi and wired network issues and optimized network performance.</li>
+      <li>Resolved hardware and software issues on Windows, macOS, Linux and mobile, onsite and remote, in Japanese, English and Indonesian.</li>
+      <li>Kept IT asset inventory and multilingual technical records; cut redundant licences with Finance; reported to Japan HQ.</li></ul>
+      <a class="award" href="https://drive.google.com/file/d/1f6TB_06Ar8ICUrSU9xJ5yX9hBcV6TMHB/view?usp=sharing">Certificate of commendation from HQ, 2022</a>
+    </div></div>
+    <div class="job"><time>2010 – 2014</time><div>
+      <h3>IT internships</h3><div class="org">PT Rexel Indonesia · Pustekkom Kemendikbud · BPK RI</div>
+      <ul><li>Helpdesk support and recurring-issue analysis (Rexel, 2014).</li>
+      <li>Built a helpdesk system that cut paperwork by 75%, and ran user acceptance testing that found 15+ critical defects (Pustekkom, 2013).</li>
+      <li>Helped develop a helpdesk web application and its documentation (BPK RI, 2010).</li></ul>
+    </div></div>
+  </div>
+</div></section>
+
+<style>
+#skills{background:var(--card)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:24px 32px;margin-top:20px}
+.sk h3{font-size:18px;margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.sk .chips span{font-size:14px;background:var(--bg)}
+</style>
+<section class="band" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.cl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:0 40px;margin-top:20px}
+.cert{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:16px 0;border-top:1px solid var(--line);text-decoration:none}
+.cert b{font-weight:600}
+.cert span{color:var(--mute);font-size:15px;grid-column:1}
+.cert time{color:var(--mute);font-size:14px;grid-row:1;grid-column:2}
+a.cert:hover b{text-decoration:underline}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px 40px;margin-top:44px}
+.edu h3{font-size:18px;margin-bottom:6px}
+.edu p{color:var(--mute);font-size:15px;margin:0}
+</style>
+<section class="band" id="certs"><div class="wrap">
+  <h2>Certifications &amp; training</h2>
+  <div class="cl" id="cl"></div>
+  <div class="edu">
+    <div><h3>B.Sc. Computer Science (S.Kom), Information Systems</h3><p>UIN Syarif Hidayatullah Jakarta, 2017 · GPA 3.34</p></div>
+    <div><h3>Diploma, IT &amp; Software Engineering</h3><p>Politeknik Negeri Jakarta and CEP CCIT Universitas Indonesia (double degree), 2010</p></div>
+    <div><h3>Languages</h3><p>Indonesian (native) · English (working proficiency) · Japanese (JLPT N3)</p></div>
+  </div>
+</div></section>
+
+<style>
+footer{background:#0b0c0c;color:#f4f6f5}
+footer h2{color:#b8f5d0}
+footer p{color:#c9d1ce}
+footer .btn{border-color:#f4f6f5}
+footer .btn.solid{background:#b8f5d0;color:#0b0c0c;border-color:#b8f5d0}
+footer .addr{margin-top:16px;font-size:15px;color:#a9b3b0}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+  <h2>Let’s talk</h2>
+  <p>Open to entry-level SOC Analyst, IT Security and security-minded IT support roles, remote or in Jakarta. Japanese-speaking teams especially welcome.</p>
+  <div class="btns">
+    <a class="btn solid" href="mailto:sarahkurnia3@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/sarah-kurniasih">LinkedIn</a>
+    <a class="btn" href="https://github.com/sarahkurn">GitHub</a>
+  </div>
+  <p class="addr">sarahkurnia3@gmail.com</p>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const w=[['Skills',40],['Sector',20],['Experience',15],['Work pattern',10],['Education',10],['Location',5]];
+document.getElementById('bars').innerHTML=w.map(([n,v])=>`<div class="bar"><span>${n}</span><i style="width:${v/40*100}%"></i><em>${v}</em></div>`).join('');
+const sk=[['Networking',['TCP/IP','Routing & switching','VLAN','OSPF','ACL','NAT','VPN concepts','Wi-Fi / LAN troubleshooting']],
+['Security foundations',['Authentication & sessions','Row Level Security','Least privilege','Secrets management','Patch management','Backup & recovery']],
+['Systems & cloud',['Windows','macOS','Linux','Microsoft 365 admin','VMware','AWS','BOX']],
+['Development & automation',['JavaScript','Next.js','SQL / PostgreSQL','REST APIs','Git & GitHub','Python basics']],
+['IT service',['Remote desktop support','JIRA ticketing','IT asset management','Technical writing EN / JP / ID']]];
+document.getElementById('sk').innerHTML=sk.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+const cl=[['CCNA: Enterprise Networking, Security & Automation','Cisco Networking Academy (Digitalent KOMINFO)','Jun 2024','https://www.credly.com/badges/daf436c5-bff3-433f-9f17-9d5d5fe85911'],
+['DevNet Associate','Cisco Networking Academy (Digitalent KOMINFO)','Mar 2024','https://www.credly.com/badges/27b8d423-e55a-4cb6-aa09-94a42758906e'],
+['Full Stack Web Development Program','Capstone: Laras Karya','2026',''],
+['AWS Academy Cloud Foundations','Amazon Web Services','Sep 2023','https://www.credly.com/badges/8846bca1-ed60-4ebf-bcc0-e0e0ae1dabda/public_url'],
+['Google Project Management Professional Certificate','Google (Coursera)','Aug 2023','https://coursera.org/share/70d86bfacdfbfe8b4a745c8c2ca62879'],
+['Full Stack Digital Marketing Program','RevoU','Sep 2023','https://drive.google.com/file/d/14rFuRXxy3px-1w2ELub_cIGZJhbGacpP/view?usp=sharing'],
+['Data Engineering Certification','DQLab (Digitalent KOMINFO)','Dec 2022','https://drive.google.com/file/d/16TQRr_JSJcVyID-vBfM35WiNCf-0Zcjd/view?usp=sharing'],
+['Japanese Language Proficiency Test N3','Japan Foundation','Jan 2017','https://drive.google.com/file/d/1Agf0NZI7vFkDcL7y2OB4AN9bLHEhszZy/view?usp=sharing']];
+document.getElementById('cl').innerHTML=cl.map(([t,o,d,u])=>{const inner=`<b>${esc(t)}</b><time>${esc(d)}</time><span>${esc(o)}</span>`;return u?`<a class="cert" href="${esc(u)}">${inner}</a>`:`<div class="cert">${inner}</div>`}).join('');
+const btn=document.getElementById('copy');
+btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('sql').textContent);btn.textContent='Copied'}catch(e){btn.textContent='Select & copy'}setTimeout(()=>btn.textContent='Copy',1800)});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('animateMotion').forEach(a=>a.remove());
+}
+</script>
+</body>
+</html>
